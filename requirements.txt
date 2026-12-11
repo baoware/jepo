@@ -1,0 +1,30 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+torch==2.10.0+cu126
+torchvision==0.25.0+cu126
+
+# Pinned to the versions the reported runs used. transformers 5.x renamed
+# several call-site APIs, so the >=4.40 floor these lines used to carry can
+# resolve to a release this code does not run on.
+transformers==5.2.0
+accelerate==1.12.0
+datasets==4.6.0
+tokenizers==0.22.2
+
+sentencepiece
+protobuf
+scipy
+scikit-learn==1.8.0
+
+numpy>=2.0
+tqdm
+pillow
+
+huggingface_hub==1.5.0
+
+python-dotenv
+
+webdataset>=1.0
+
+# test suite
+pytest
