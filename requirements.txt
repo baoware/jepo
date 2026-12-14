@@ -1,0 +1,24 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+# the versions used in the paper
+torch==2.10.0+cu126
+torchvision==0.25.0+cu126
+transformers==5.2.0
+accelerate==1.12.0
+datasets==4.6.0
+tokenizers==0.22.2
+huggingface_hub==1.5.0
+safetensors==0.7.0
+pyarrow==23.0.1
+sentencepiece==0.2.1
+protobuf==6.33.5
+scipy==1.17.1
+scikit-learn==1.8.0
+numpy==2.4.2
+pillow==12.1.1
+tqdm==4.67.3
+python-dotenv==1.2.1
+webdataset==1.0.2
+click==8.3.1  # needed by the hf command line tool
+
+pytest==9.0.3  # tests
