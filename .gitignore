@@ -1,0 +1,35 @@
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# environments and secrets
+venv
+.venv
+.env
+
+# model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+checkpoints
+
+# datasets and caches
+data
+.cache/
+
+# logs and hpc outputs
+*.log
+*.out
+*.err
+logs/*
+!assets/eval_phash_blocklist.txt
+runs/
+
+# ide and system
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
